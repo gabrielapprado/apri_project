@@ -1,7 +1,7 @@
 import styles from './IconCard.module.css'
 import type { LucideIcon } from 'lucide-react'
 
-interface IconCardProps {
+export interface IconCardProps {
     icon: LucideIcon,
     titulo: string,
     descricao: string

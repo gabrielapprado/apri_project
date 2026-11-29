@@ -12,6 +12,7 @@ import Selo from "../../ui/Selo"
 import InfoCurso from "../../ui/InfoCursos"
 import styles from "./Cursos.module.css"
 import Footer from '../../layout/Footer'
+import Reveal from '../../layout/Reveal'
 
 const VarianteCategoria: Record<CategoriaCursos, VarianteSelo> = {
     'Arquitetura': 'azul',
@@ -59,6 +60,7 @@ function Cursos() {
             </Section>
 
             <Section tom='claro'>
+                <Reveal>
                 <Container>
                     <div className={styles.filtro}>
                         <label htmlFor="filtro-categoria" className={styles.filtroLabel}>
@@ -96,9 +98,11 @@ function Cursos() {
                         <p className={styles.vazio}>Nenhum curso encontrado nesta categoria.</p>
                     )}
                 </Container>
+                </Reveal>
             </Section>
 
             <Section tom="terroso">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Por que fazer nossos cursos?" />
                     <div className={styles.destaques}>
@@ -111,6 +115,7 @@ function Cursos() {
                         ))}
                     </div>
                 </Container>
+                </Reveal>
             </Section>
 
             <Footer />
