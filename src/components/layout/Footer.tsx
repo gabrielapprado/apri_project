@@ -11,7 +11,7 @@ const navegacao = [
 ]
 
 const mais = [
-  { label: 'Seja um Associado', to: '/associados' },
+  { label: 'Seja um Associado', to: '/associese' },
   { label: 'Seja um Patrono', to: '/patrono' },
   { label: 'Parceiros', to: '/parceiros' },
   { label: 'Sobre a Associação', to: '/sobre' },

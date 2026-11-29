@@ -9,6 +9,7 @@ import { blogPosts } from "../../../data/blogPosts"
 import Selo from "../../ui/Selo"
 import { eventos } from "../../../data/eventosPosts"
 import InfoEventos from "../../ui/InfoEventos"
+import Reveal from "../../layout/Reveal"
 
 const VarianteCategoriaPost: Record<categoriaPosts, VarianteSelo> ={
     'Arquitetura':'azul',
@@ -22,6 +23,7 @@ function CDinamicosTab(){
     return(
         <div>
             <Section tom="claro">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Blog e Notícias" descricao="Blogs, novidades e atualizações sobre patrimônio e cultura" linha={false}/>
                     <CardGrid>
@@ -39,9 +41,11 @@ function CDinamicosTab(){
                         ))}
                     </CardGrid>
                 </Container>
+                </Reveal>
             </Section>
 
             <Section tom="terroso">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Próximos Eventos" descricao="Participe de palestras, visitas e workshops promovidos pela APRI"/>
                     <CardGrid>
@@ -60,6 +64,7 @@ function CDinamicosTab(){
                         ))}
                     </CardGrid>
                 </Container>
+                </Reveal>
             </Section>
         </div>
     )

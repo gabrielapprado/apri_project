@@ -9,6 +9,7 @@ import { IoLockClosedOutline, IoClose } from "react-icons/io5";
 import { useState } from "react"
 import { Link } from "react-router-dom"
 import LinkButton from "../../ui/LinkButton"
+import Reveal from "../../layout/Reveal"
 
 
 function CInstitucionaisTab(){
@@ -20,6 +21,7 @@ function CInstitucionaisTab(){
     return(
         <div>
         <Section tom="claro">
+            <Reveal>
             <Container>
                 <SectionHeader titulo="Publicações e Documentos Oficiais" descricao="Artigos técnicos, livros, relatórios e materiais produzidos pela APRI"
                 linha={false} />
@@ -105,9 +107,11 @@ function CInstitucionaisTab(){
                
 
             </Container>
+            </Reveal>
         </Section>
 
         <Section tom="terroso">
+            <Reveal>
             <Container>
                 <SectionHeader titulo="Links Institucionais" descricao="Órgãos e programas de apoio ao patrimônio cultural" linha={false}/>
                 <div className={styles.gridLink}>
@@ -122,6 +126,7 @@ function CInstitucionaisTab(){
                     ))}
                 </div>
             </Container>
+            </Reveal>
         </Section>
         </div>
     )

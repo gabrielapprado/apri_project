@@ -10,14 +10,14 @@ function ParticiparGrid() {
                 titulo="Seja Associado"
                 descricao="Como associado, você faz parte da comunidade APRI, participa de assembleias, tem acesso aos cursos e eventos, contribuindo com uma taxa anual simbólica. É ideal para quem deseja acompanhar de perto as ações da associação e colaborar de forma contínua."
                 botaoTexto="Saiba Mais"
-                botaoTo="/comoparticipar"
+                botaoTo="/associese"
             />
             <ParticiparCard
                 icon={Briefcase}
                 titulo="Seja Patrono"
                 descricao="Como patrono, você apoia financeiramente projetos específicos de educação patrimonial. Pode escolher qual iniciativa deseja patrocinar, contribuindo para a produção de conhecimento técnico voltado ao interesse público."
                 botaoTexto="Quero Ser Patrono →"
-                botaoTo="/comoparticipar"
+                botaoTo="/patrono"
                 destaque
             />
         </div>

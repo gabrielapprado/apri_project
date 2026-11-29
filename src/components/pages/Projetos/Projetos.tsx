@@ -10,6 +10,7 @@ import Card from '../../ui/Card'
 import Selo, {type VarianteSelo} from '../../ui/Selo'
 import Arrecadacao from '../../ui/Arrecadacao'
 import Footer from '../../layout/Footer'
+import Reveal from '../../layout/Reveal'
 
 
 
@@ -28,6 +29,7 @@ function Projetos(){
                 </Container>
             </Section>
             <Section tom="terroso">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Projetos de Restauro" />
                     <div className={styles.descricao}>
@@ -42,27 +44,29 @@ function Projetos(){
                         conduzidos a partir de diretrizes técnicas e institucionais, com foco na
                         conservação adequada do patrimônio.
                     </p>
-                </div>
+                    </div>
 
-                <LinkButton cor="dourado" text="Confira o Estatuto" to="/estatuto.pdf" target="_blank" rel="noopener noreferrer" />
+                    <LinkButton cor="dourado" text="Confira o Estatuto" to="/estatuto.pdf" target="_blank" rel="noopener noreferrer" />
 
-                <CardGrid>
-                    {projetosRestauro.map((projeto)=>(
-                        <Card
-                            key={projeto.id}
-                            imagem={projeto.img}
-                            imagemAlt={projeto.name}
-                            titulo={projeto.name}
-                            descricao={projeto.desc}
-                            botaoTexto="Leia a História"
-                            botaoTo={`/projetos/restauro/${projeto.id}`}
-                            selo={<Selo texto={`Desde ${projeto.year}`} variante='escuro' posicao='direita'/>}
-                        />
-                    ))}
-                </CardGrid>
+                    <CardGrid>
+                        {projetosRestauro.map((projeto)=>(
+                            <Card
+                                key={projeto.id}
+                                imagem={projeto.img}
+                                imagemAlt={projeto.name}
+                                titulo={projeto.name}
+                                descricao={projeto.desc}
+                                botaoTexto="Leia a História"
+                                botaoTo={`/projetos/restauro/${projeto.id}`}
+                                selo={<Selo texto={`Desde ${projeto.year}`} variante='escuro' posicao='direita'/>}
+                            />
+                        ))}
+                    </CardGrid>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom='claro'>
+                <Reveal>
                 <Container>
                     <SectionHeader titulo='Projetos de Educação Patrimonial'/>
                     <div className={styles.descricao}>
@@ -88,8 +92,10 @@ function Projetos(){
                         ))}
                     </CardGrid>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom="terroso">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Quer saber mais?" descricao="Entre em contato para conhecer melhor nossos projetos e formas de participação." />
                     <div className={styles.botoes}>
@@ -97,6 +103,7 @@ function Projetos(){
                         <LinkButton cor="rose" to="/contato" text="Fale Conosco" />
                     </div>
                 </Container>
+                </Reveal>
             </Section>
             <Footer />
         </div>

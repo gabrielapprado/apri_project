@@ -22,6 +22,8 @@ import ProjetoEduDetalhes from './components/pages/Projetos/ProjetoEduDetalhes'
 import PostagensDetalhes from './components/pages/CentroConteudos/PostagensDetalhes'
 import CursoDetalhes from './components/pages/Cursos/CursosDetalhes'
 import EventosDetalhes from './components/pages/CentroConteudos/EventosDetalhes'
+import Patronos from './components/pages/Patronos/Patronos'
+import Associados from './components/pages/Associados/Associados'
 
 function App() {
   
@@ -49,6 +51,8 @@ function App() {
 
 
           <Route path="/comoparticipar" element={<ComoParticipar />} />
+          <Route path='/patrono' element={<Patronos/>} />
+          <Route path='/associese' element={<Associados/>} />
           <Route path="/parceiros" element={<Parceiros />} />
           <Route path="/sobre" element={<Sobre />} />
           <Route path="/contato" element={<Contato />} />

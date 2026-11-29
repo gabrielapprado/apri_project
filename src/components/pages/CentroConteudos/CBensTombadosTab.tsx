@@ -8,6 +8,7 @@ import type { VarianteSelo } from "../../ui/Selo"
 import Selo from "../../ui/Selo"
 import { LuExternalLink, LuTriangleAlert } from 'react-icons/lu'
 import styles from './CBensTombadosTab.module.css'
+import Reveal from "../../layout/Reveal"
 
 
 const varianteOrgao : Record<tiposEsfera, VarianteSelo> ={
@@ -21,6 +22,7 @@ function CBensTombadosTab(){
     return(
         <div>
             <Section tom="claro">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Bens Tombados de Itu" descricao="Reunimos aqui, de forma acessível, os bens protegidos por lei nos âmbitos municipal, estadual e federal. As informações têm caráter informativo e cultural — 
                     para dados oficiais e atualizados, consulte sempre o órgão responsável." 
@@ -58,12 +60,14 @@ function CBensTombadosTab(){
                     </a>
                 </div>
                 </Container>
+                </Reveal>
             </Section>
             
             
 
             
             <section className={styles.dano}>
+            <Reveal>
             <div className={styles.wrap}>
                 <header className={styles.danoCabecalho}>
                 <LuTriangleAlert size={48} className={styles.danoIcone} aria-hidden="true" />
@@ -133,6 +137,7 @@ function CBensTombadosTab(){
                 </article>
                 </div>
             </div>
+            </Reveal>
             </section>
         </div>
     )
