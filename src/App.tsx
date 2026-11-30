@@ -24,6 +24,7 @@ import CursoDetalhes from './components/pages/Cursos/CursosDetalhes'
 import EventosDetalhes from './components/pages/CentroConteudos/EventosDetalhes'
 import Patronos from './components/pages/Patronos/Patronos'
 import Associados from './components/pages/Associados/Associados'
+import RotaProtegida from './components/auth/RotaProtegida'
 
 function App() {
   
@@ -58,8 +59,8 @@ function App() {
           <Route path="/contato" element={<Contato />} />
           <Route path="/entrar" element={<Login />} />
           <Route path="/esqueci-senha" element={<EsqueciSenha />} />
-          <Route path="/administrador" element={<AreaAdministrador />} />
-          <Route path="/associados" element={<AreaAssociados />} />
+          <Route path="/administrador" element={<RotaProtegida><AreaAdministrador /></RotaProtegida>} />
+          <Route path="/associados" element={<RotaProtegida><AreaAssociados /></RotaProtegida>} />
         </Routes>
       </main>
     </div>

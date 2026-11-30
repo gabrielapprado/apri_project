@@ -6,6 +6,7 @@ import Container from '../../ui/Container';
 import IconCardGridSCONST from '../../ui/IconCardGridSCONST';
 import styles from './Associados.module.css';
 import Footer from '../../layout/Footer';
+import Reveal from '../../layout/Reveal';
 
 export function Associados() {
   const [nome, setNome] = useState('');
@@ -64,6 +65,7 @@ export function Associados() {
 
      
       <Section tom="claro">
+        <Reveal>
         <Container>
           <SectionHeader titulo="O que é ser Associado" />
           <div className={styles.introText}>
@@ -84,10 +86,12 @@ export function Associados() {
 
           <IconCardGridSCONST items={cardsBeneficios} />
         </Container>
+        </Reveal>
       </Section>
 
       
       <Section tom="terroso">
+        <Reveal>
         <Container>
           <SectionHeader titulo="Como se Associar" />
 
@@ -149,10 +153,12 @@ export function Associados() {
             </div>
           </div>
         </Container>
+        </Reveal>
       </Section>
 
      
       <Section tom="claro">
+        <Reveal>
         <Container>
           <SectionHeader titulo="Solicite sua Associação" />
 
@@ -241,6 +247,7 @@ export function Associados() {
             </div>
           </div>
         </Container>
+        </Reveal>
       </Section>
       <Footer/>
     </main>

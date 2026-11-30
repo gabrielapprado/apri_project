@@ -1,8 +1,9 @@
 import { useState } from 'react'
 import styles from './Header.module.css'
-import { Link, NavLink } from 'react-router-dom'
+import { Link, NavLink, useNavigate } from 'react-router-dom'
 import logo from "../../assets/Logo-APRI.png"
 import LinkButton from '../ui/LinkButton'
+import { useAuth } from '../../context/AuthProvider'
 
 const links = [
     { to: '/', label: 'Início', end: true },
@@ -17,8 +18,16 @@ const links = [
 
 function Header() {
     const [open, setOpen] = useState(false)
+    const { estaLogado, logout } = useAuth()
+    const navigate = useNavigate()
 
     const closeMenu = () => setOpen(false)
+
+    function handleSair() {
+        logout()
+        closeMenu()
+        navigate('/entrar')
+    }
 
     return (
         <nav className={styles.navbar}>
@@ -58,7 +67,13 @@ function Header() {
                     ))}
                 </ul>
 
-                <LinkButton to='/entrar' text='Entrar' cor={"vermelho"} />
+                {estaLogado ? (
+                    <div className={styles.sair} onClick={handleSair}>
+                        <LinkButton to='/entrar' text='Sair' cor={"vermelho"} />
+                    </div>
+                ) : (
+                    <LinkButton to='/entrar' text='Entrar' cor={"vermelho"} />
+                )}
 
             </div>
 

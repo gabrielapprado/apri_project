@@ -12,6 +12,7 @@ import Section from "../../ui/Section";
 import SectionHeader from "../../ui/SectionHeader";
 import styles from "./Contato.module.css";
 import Footer from "../../layout/Footer";
+import Reveal from "../../layout/Reveal";
 
 const ENDERECO_RUA = "Rua Dr. José Elias, 9 - Centro";
 const ENDERECO_CIDADE = "Itu, São Paulo";
@@ -73,6 +74,7 @@ function Contato() {
       </Section>
 
       <section className={styles.section}>
+        <Reveal>
         <div className={styles.grid}>
           
           <div className={styles.contatoStyle}>
@@ -194,10 +196,12 @@ function Contato() {
             )}
           </div>
         </div>
+        </Reveal>
       </section>
 
       
       <section className={styles.section2}>
+        <Reveal>
         <div className={styles.container}>
           <div className={styles.column}>
             <LuMapPin size={48} className={styles.icon2} />
@@ -213,6 +217,7 @@ function Contato() {
             </a>
           </div>
         </div>
+        </Reveal>
       </section>
       <Footer />
     </>

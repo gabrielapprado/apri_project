@@ -10,14 +10,16 @@ import { useState } from "react"
 import { Link } from "react-router-dom"
 import LinkButton from "../../ui/LinkButton"
 import Reveal from "../../layout/Reveal"
+import { useAuth } from "../../../context/AuthProvider"
 
 
 function CInstitucionaisTab(){
-    
-    const ehAssociado = false; 
+
+    const { estaLogado } = useAuth()
+    const ehAssociado = estaLogado // admin também enxerga o conteúdo
 
     const [modalAberta, setModalAberta] = useState(false);
-    
+
     return(
         <div>
         <Section tom="claro">
@@ -25,7 +27,7 @@ function CInstitucionaisTab(){
             <Container>
                 <SectionHeader titulo="Publicações e Documentos Oficiais" descricao="Artigos técnicos, livros, relatórios e materiais produzidos pela APRI"
                 linha={false} />
-                    
+
                 <div className={styles.gridInsticucional}>
                     {institucionais.map((c) => (
                         <div
@@ -34,7 +36,10 @@ function CInstitucionaisTab(){
                             onClick={() => {
                                 if (!ehAssociado) {
                                     setModalAberta(true);
+                                    return
                                 }
+                                // Associado logado: aqui entra a ação de abrir/baixar o conteúdo
+                                console.log("Abrir conteúdo:", c.titulo)
                             }}
                         >
                             <div className={styles.top}>
@@ -61,8 +66,8 @@ function CInstitucionaisTab(){
                     ))}
                 </div>
 
-                
-                {modalAberta && (
+
+                {modalAberta && !ehAssociado && (
                     <div
                         className={styles.overlay}
                         onClick={() => setModalAberta(false)}
@@ -103,9 +108,6 @@ function CInstitucionaisTab(){
                     </div>
                 )}
 
-
-               
-
             </Container>
             </Reveal>
         </Section>
@@ -116,7 +118,7 @@ function CInstitucionaisTab(){
                 <SectionHeader titulo="Links Institucionais" descricao="Órgãos e programas de apoio ao patrimônio cultural" linha={false}/>
                 <div className={styles.gridLink}>
                     {linksExternos.map((link)=>(
-                        <a key={link.id} href={link.url} target="_blank" className={styles.cardLink}>
+                        <a key={link.id} href={link.url} target="_blank" rel="noreferrer" className={styles.cardLink}>
                             <div className={styles.top}>
                                 <h3>{link.titulo}</h3>
                                 <CiShare1 />

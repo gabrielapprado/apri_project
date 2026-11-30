@@ -5,6 +5,7 @@ import styles from "./AreaAssociados.module.css"
 import Section from "../../ui/Section"
 import Container from "../../ui/Container"
 import Footer from "../../layout/Footer"
+import { useAuth } from "../../../context/AuthProvider"
 
 
 
@@ -65,6 +66,7 @@ function iniciais(nome: string) {
 
 function AreaAssociados() {
     const navigate = useNavigate()
+    const { logout } = useAuth()
     const [busca, setBusca] = useState("")
 
     const associadosFiltrados = associados.filter(a =>
@@ -72,7 +74,8 @@ function AreaAssociados() {
     )
 
     function handleSair() {
-        navigate("/login")
+        logout()
+        navigate("/entrar")
     }
 
     function handleBaixar(titulo: string) {

@@ -6,6 +6,7 @@ import Container from '../../ui/Container';
 import IconCardGridSCONST from '../../ui/IconCardGridSCONST';
 import styles from './Patronos.module.css';
 import Footer from '../../layout/Footer';
+import Reveal from '../../layout/Reveal';
 
 export function Patronos() {
   const [nome, setNome] = useState('');
@@ -80,6 +81,7 @@ export function Patronos() {
 
 
       <Section tom="claro">
+        <Reveal>
         <Container>
           <SectionHeader titulo="O que é a APRI?" />
           <p className={styles.introText}>
@@ -93,9 +95,11 @@ export function Patronos() {
         <IconCardGridSCONST items={cardsConheceAPRI} />
 
         </Container>
+        </Reveal>
       </Section>
 
       <Section tom="terroso">
+        <Reveal>
         <Container>
           <SectionHeader titulo ="Por que você deve participar?" />
 
@@ -145,10 +149,12 @@ export function Patronos() {
             </div>
           </div>
         </Container>
+        </Reveal>
       </Section>
 
 
       <Section tom="claro">
+        <Reveal>
         <Container>
           <div className={styles.diferencaCard}>
             <h2 className={styles.diferencaTitle}>Faça a Diferença</h2>
@@ -161,9 +167,11 @@ export function Patronos() {
             </button>
           </div>
         </Container>
+        </Reveal>
       </Section>
 
       <Section tom="terroso">
+        <Reveal>
         <Container>
           <div ref={formRef}>
             <SectionHeader titulo="Cadastre-se como Patrono" />
@@ -247,6 +255,7 @@ export function Patronos() {
             </div>
           </div>
         </Container>
+        </Reveal>
       </Section>
       <Footer/>
     </main>
