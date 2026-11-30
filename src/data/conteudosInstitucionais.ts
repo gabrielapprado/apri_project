@@ -13,7 +13,7 @@ type tiposConteudo = "Artigo" | "Livro" | "Revista" |"Relatório"
 
 
 
-export const institucionais = [
+export const institucionais : Institucionais[] = [
   {
     id: 1,
     tipo: "Artigo",
