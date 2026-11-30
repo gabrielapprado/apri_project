@@ -1,7 +1,7 @@
 .gridLink,
 .gridInsticucional {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr)); /* minmax(0) impede estouro */
+    grid-template-columns: repeat(2, minmax(0, 1fr)); 
     gap: var(--space-sm);
     padding: clamp(1rem, 4vw, 2rem);
     align-items: stretch;
@@ -233,6 +233,92 @@
 .linkAssociar:hover {
     opacity: 0.75;
 }
+
+
+.detalhesConteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    text-align: left;
+    gap: 14px;
+}
+
+.tipoConteudo {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background-color: rgba(166, 126, 67, 0.13);
+    color: var(--borgonha);
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tituloModal {
+    font-size: 1.55rem;
+    line-height: 1.35;
+    color: var(--borgonha);
+    margin: 0;
+}
+
+.dataModal {
+    font-size: 0.85rem;
+    color: #888;
+    margin: 0;
+}
+
+.divisorModal {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(0, 0, 0, 0.12);
+    margin: 5px 0;
+}
+
+.sobreConteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sobreConteudo h3 {
+    font-size: 1.1rem;
+    color: var(--text);
+    font-family: var(--font-body);
+    margin: 0;
+}
+
+.sobreConteudo p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #333;
+    margin: 0;
+}
+
+.areaDownload {
+    width: 100%;
+    margin-top: 12px;
+}
+
+.botaoDownload {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--dourado);
+    color: var(--borgonha);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botaoDownload:hover {
+    opacity: 0.85;
+}
+
 
 /* ---------- Mobile ---------- */
 @media (max-width: 650px) {
