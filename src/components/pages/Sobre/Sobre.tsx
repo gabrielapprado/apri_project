@@ -1,4 +1,5 @@
 import Footer from "../../layout/Footer";
+import Reveal from "../../layout/Reveal";
 import CardApresentacao from "../../ui/CardApresentacao";
 import Container from "../../ui/Container"
 import Section from "../../ui/Section"
@@ -64,6 +65,7 @@ function Sobre(){
                 </Container>
             </Section>
             <Section tom="claro">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="O que fazemos?" />
                     <div className={styles.gridSobre}>
@@ -77,8 +79,10 @@ function Sobre(){
                         ))}
                     </div>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom="terroso">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Como atuamos"/>
                     <div className={styles.atuacao}>
@@ -93,8 +97,10 @@ function Sobre(){
                             respeito às normas de preservação e transparência na aplicação de recursos.</p>
                     </div>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom="claro">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Estrutura" />
 
@@ -145,8 +151,10 @@ function Sobre(){
                         </div>
                     </div>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom="terroso">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Documentos"/>
                     <div className={styles.destaques}>
@@ -168,8 +176,10 @@ function Sobre(){
                         ))}
                     </div>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom="claro">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Governança"/>
                     <div className={styles.atuacao}>
@@ -191,8 +201,10 @@ function Sobre(){
                         </p>
                     </div>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom="terroso">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Transparência"/>
                     <div className={styles.atuacao}>
@@ -212,6 +224,7 @@ function Sobre(){
                         </p>
                     </div>
                 </Container>
+                </Reveal>
             </Section>
             <Footer />
         </div>

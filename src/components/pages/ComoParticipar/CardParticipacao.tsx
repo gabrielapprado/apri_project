@@ -2,6 +2,7 @@ import { Check } from "lucide-react"
 import LinkButton from "../../ui/LinkButton"
 import type { FormaParticipacao } from "../../../data/formasParticipacao"
 import styles from "./CardParticipacao.module.css"
+import Reveal from "../../layout/Reveal"
 
 function CardParticipacao({
   icon: Icon,
@@ -15,6 +16,7 @@ function CardParticipacao({
   cor,
 }: FormaParticipacao) {
   return (
+    <Reveal>
     <article className={`${styles.card} ${styles[cor]}`}>
       <div className={styles.conteudo}>
         <header className={styles.cabecalho}>
@@ -49,6 +51,7 @@ function CardParticipacao({
         <LinkButton cor={cor} text={buttonText} to={link} />
       </aside>
     </article>
+    </Reveal>
   )
 }
 

@@ -8,6 +8,7 @@ import styles from "./AreaAdministrador.module.css"
 import Section from "../../ui/Section"
 import Container from "../../ui/Container"
 import Footer from "../../layout/Footer"
+import {useAuth} from "../../../context/AuthProvider"
 
 
 /* ───────────── Tipos ───────────── */
@@ -437,6 +438,7 @@ function PainelEdicao({ associado, onChange, onSalvar, onCancelar }: PainelEdica
 
 function AreaAdministrador() {
     const navigate = useNavigate()
+    const { logout } = useAuth()
 
     const [aba, setAba] = useState<Aba>("conteudos")
     const [modal, setModal] = useState<TipoModal | null>(null)
@@ -484,6 +486,7 @@ function AreaAdministrador() {
     /* ── Ações gerais ── */
 
     function handleSair() {
+        logout()
         navigate("/entrar")
     }
 

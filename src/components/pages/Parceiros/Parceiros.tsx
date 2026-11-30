@@ -9,6 +9,7 @@ import CardParceiros from "./CardParceiros"
 import LinkButton from "../../ui/LinkButton"
 import Footer from "../../layout/Footer"
 import CardApresentacao from "../../ui/CardApresentacao"
+import Reveal from "../../layout/Reveal"
 
 function Parceiros(){
 
@@ -55,6 +56,7 @@ function Parceiros(){
                 </Container>
             </Section>
             <Section tom="claro">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Tipos de Parceiros"  />
                      <div className={styles.destaques}>
@@ -68,8 +70,10 @@ function Parceiros(){
                         ))}
                     </div>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom="terroso">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Nossos Parceiros"  />
                      <div className={styles.parceirosGrid}>
@@ -83,8 +87,10 @@ function Parceiros(){
                         ))}
                     </div>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom="claro">
+                <Reveal>
                 <Container>
                     <SectionHeader titulo="Destaque de Parceirias"  descricao="Algumas parcerias se destacam pelo impacto gerado nos projetos desenvolvidos, contribuindo diretamente para a preservação e valorização do patrimônio cultural." />
                     <CardGrid>
@@ -99,8 +105,10 @@ function Parceiros(){
                         ))}
                     </CardGrid>
                 </Container>
+                </Reveal>
             </Section>
             <Section tom="vermelho">
+                <Reveal>
                 <Container>
                     <div className={styles.iconDestaqueDourado}>
                         <LuMail size={36} />
@@ -108,6 +116,7 @@ function Parceiros(){
                     <SectionHeader titulo="Seja um Parceiro" descricao="A APRI está aberta a novas parcerias que compartilhem do compromisso com a preservação do patrimônio cultural. Se sua instituição deseja colaborar com nossas iniciativas, entre em contato conosco." linha={false}/>
                     <LinkButton cor="dourado" text="Entrar em contato →" to='/contato' />
                 </Container>
+                </Reveal>
             </Section>
             <Footer />
         </div>

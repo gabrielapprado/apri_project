@@ -53,9 +53,7 @@
 /* ───────── Abas ───────── */
 
 .abas_barra {
-  position: sticky;
-  top: 4rem;
-  z-index: 40;
+  position: static;
   background-color: #f5ebe0;
   border-bottom: 2px solid rgba(205, 163, 53, 0.25);
 }
@@ -491,10 +489,6 @@
 
   .hero_titulo {
     font-size: 2.4rem;
-  }
-
-  .abas_barra {
-    position: static;
   }
 
   .cabecalho {

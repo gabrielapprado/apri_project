@@ -95,6 +95,10 @@
     transform: translateY(-8px) rotate(-45deg);
 }
 
+.sair {
+    display: flex;
+    flex-shrink: 0;
+}
 
 @media (max-width: 1024px) {
     .navbar {
@@ -134,5 +138,14 @@
         align-items: flex-start;
         gap: 1rem;
         margin: 0;
+    }
+
+    .sair {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sair a {
+        text-align: center;
     }
 }

@@ -1,11 +1,14 @@
-import { useState, useEffect } from "react"
+import { useState } from "react"
 import InputForm from "../../form/InputForm"
 import Submit from "../../form/Submit"
 import styles from "./FormLogin.module.css"
 import { Link, useNavigate } from "react-router-dom"
 import { getUsuarios } from "../../../services/usuarios"
+import { useAuth } from "../../../context/AuthProvider"
 
 function FormLogin(){
+
+    const { login } = useAuth()
 
     const [form, setForm] = useState({
         usuario: "",
@@ -21,10 +24,6 @@ function FormLogin(){
         setForm({ ...form, [name]: value })
     }
 
-    useEffect(() => {
-        console.log(form);
-    }, [form]);
-
     function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
         e.preventDefault()
 
@@ -37,19 +36,17 @@ function FormLogin(){
 
         if (!usuarioEncontrado) {
             setErro("Email ou senha incorretos")
-            return;
+            return
         }
 
         setErro("")
-        console.log("Login realizado!");
-        console.log(usuarioEncontrado);
+        login(usuarioEncontrado)
 
-        if(usuarioEncontrado.tipo === "admin"){
+        if (usuarioEncontrado.tipo === "admin") {
             navigate("/administrador")
-        }else{
+        } else {
             navigate("/associados")
         }
-        
     }
 
     return (
