@@ -68,7 +68,7 @@ function Home(){
                                 titulo="História e Patrimônio de Itu"
                                 descricao="Conheça a trajetória histórica e os principais patrimônios da cidade"
                                 botaoTexto="Acesse →"
-                                botaoTo="/cursos"
+                                botaoTo="/cursos/1"
                             />
                             <Card 
                                 imagem={IgrejaMatriz} 
@@ -76,7 +76,7 @@ function Home(){
                                 titulo="Introdução a Conservação"
                                 descricao="Aprenda conceitos básicos sobre preservação e conservação patrimonial"
                                 botaoTexto="Acesse →"
-                                botaoTo="/cursos"
+                                botaoTo="/cursos/2"
                             />
                             <Card 
                                 imagem={IgrejaMatriz} 
@@ -84,7 +84,7 @@ function Home(){
                                 titulo="Arquitetura Colonial Paulista"
                                 descricao="Entenda as características da arquitetura histórica do interior de São Paulo"
                                 botaoTexto="Acesse →"
-                                botaoTo="/cursos"
+                                botaoTo="/cursos/3"
                             />
                         </CardGrid>
                         <LinkButton cor="rose" text="Ver todos os cursos →" to="/cursos" />
@@ -115,7 +115,7 @@ function Home(){
                                 descricao="Produção de materiais informativos sobre os patrimônios históricos de Itu, 
                                 distribuídos gratuitamente em escolas e espaços culturais."
                                 botaoTexto="Saiba Mais →"
-                                botaoTo="/projetos"
+                                botaoTo="/projetos/educacionais/1"
                             />
                             <Card 
                                 imagem={IgrejaMatriz} 
@@ -124,7 +124,7 @@ function Home(){
                                 descricao="Desenvolvimento de maquetes tridimensionais de edifícios 
                                 históricos para exposições e atividades educativas."
                                 botaoTexto="Saiba Mais →"
-                                botaoTo="/projetos"
+                                botaoTo="/projetos/educacionais/2"
                             />
                             <Card 
                                 imagem={IgrejaMatriz} 
@@ -133,7 +133,7 @@ function Home(){
                                 descricao="Ciclo de palestras sobre educação patrimonial voltado para estudantes 
                                 do ensino fundamental e médio."
                                 botaoTexto="Saiba Mais →"
-                                botaoTo="/projetos"
+                                botaoTo="/projetos/educacionais/3"
                             />
                         </CardGrid>
                     </Container>

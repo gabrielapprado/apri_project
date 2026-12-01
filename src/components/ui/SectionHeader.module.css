@@ -3,7 +3,10 @@
   flex-direction: column;
   align-items: center;
   gap: var(--space-sm);
+  width: 100%;
   max-width: 750px;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .linha {
@@ -17,10 +20,39 @@
 
 :global(.section-title) {
   font-size: 2.5rem;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 :global(.section-description) {
   font-family: var(--font-body);
   font-size: 1.1rem;
   line-height: 1.6;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+
+@media (max-width: 768px) {
+  :global(.section-title) {
+    font-size: 2rem;
+  }
+
+  :global(.section-description) {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding-inline: 1rem;
+  }
+
+  :global(.section-title) {
+    font-size: 1.6rem;
+  }
+
+  :global(.section-description) {
+    font-size: 0.95rem;
+  }
 }
